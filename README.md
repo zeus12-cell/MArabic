@@ -6,4 +6,4 @@ Arabisch-Vokabel-App (Web-App für das iPhone).
 - `sw.js` – Offline-Speicher
 - `manifest.webmanifest`, `icons/`, `fonts/`
 
-Netlify veröffentlicht diesen Ordner automatisch, sobald etwas auf `main` gepusht wird.
+Die App läuft auf dem iPhone als Web-App vom Home-Bildschirm.
